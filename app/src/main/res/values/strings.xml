@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">LocalisationSmartphone</string>
+    <string name="title_localisation">Localisation GPS</string>
+    <string name="searching_position">Recherche de position...</string>
+    <string name="waiting_gps">En attente du signal GPS...</string>
+    <string name="info_format"><b>Latitude :</b> %1$.6f\n<b>Longitude :</b> %2$.6f\n<b>Date :</b> %3$s\n<b>ID Appareil :</b> %4$s</string>
+    <string name="provider_status">Statut %1$s : %2$s</string>
+    <string name="provider_enabled">Source activée : %s</string>
+    <string name="provider_disabled">Source désactivée : %s</string>
+    <string name="error_sending">Erreur lors de l\'envoi</string>
+    <string name="status_updated">Position mise à jour</string>
+</resources>
